@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.custom-toast-container {
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 25px;
+}
+
+.custom-toast {
+  border-radius: 10rem !important;
+  padding: 12px 20px !important;
+  background: linear-gradient(45deg, #007bff, #00d4ff) !important;
+  color: #fff !important;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2) !important;
+}
+
+
+.Toastify__toast--error {
+    text-align: center;
+  background: linear-gradient(45deg, #315172, #00d4ff) !important;
+  color: #fff !important;
+}
+
+
